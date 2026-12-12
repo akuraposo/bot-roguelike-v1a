@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Thornbound Covenant — a roguelike deckbuilder</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05170f; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; box-shadow: 0 0 60px rgba(34,197,94,0.25); }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Thornbound Covenant: a roguelike deckbuilder. Climb the World-Tree, plant Thorn that bursts and spreads, chain Growth cards, and defeat the Heartrot Titan."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./src/1-seeded-random.js"></script>
+<script src="./src/2-card-library.js"></script>
+<script src="./src/3-enemy-bestiary.js"></script>
+<script src="./src/4-run-map.js"></script>
+<script src="./src/5-combat-engine.js"></script>
+<script src="./src/6-relics-and-rewards.js"></script>
+<script src="./src/7-render-battle.js"></script>
+<script src="./src/8-render-map-and-cards.js"></script>
+<script src="./src/9-main-loop-input.js"></script>
+</body>
+</html>
